@@ -1,0 +1,2042 @@
+[
+ {
+  "inst": "5678",
+  "id": "0J6S3XAbTxlMskSZ",
+  "old": "jc · Hilton · Agent MCP – ChatGPT (no auth, secret URL)",
+  "new": "Hilton · Agent MCP – ChatGPT (no auth, secret URL)",
+  "note": "WHAT: Agent MCP – ChatGPT (no auth, secret URL)\nCOVERS: Hilton\nRUNS: MCP tool\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "0J6S3XAbTxlMskSZ",
+  "old": "jc · Hilton · Agent MCP – ChatGPT (no auth, secret URL)",
+  "new": "Hilton · Agent MCP – ChatGPT (no auth, secret URL)",
+  "note": "WHAT: Agent MCP – ChatGPT (no auth, secret URL)\nCOVERS: Hilton\nRUNS: MCP tool\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "hiltonAgentPdf001",
+  "old": "jc · Hilton · Agent – PDF report",
+  "new": "Hilton · Agent – PDF report",
+  "note": "WHAT: Agent – PDF report\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: OneDrive, SharePoint",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "hiltonAgentPdf001",
+  "old": "jc · Hilton · Agent – PDF report",
+  "new": "Hilton · Agent – PDF report",
+  "note": "WHAT: Agent – PDF report\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: OneDrive, SharePoint",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "hiltonAgentProg1",
+  "old": "jc · Hilton · Agent – Progress update",
+  "new": "Hilton · Agent – Progress update",
+  "note": "WHAT: Agent – Progress update\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_ingest,kb_progress_add…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "hiltonAgentProg1",
+  "old": "jc · Hilton · Agent – Progress update",
+  "new": "Hilton · Agent – Progress update",
+  "note": "WHAT: Agent – Progress update\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_ingest,kb_progress_add…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "hiltonAgentPnL01",
+  "old": "jc · Hilton · Barron · Finance & Cost Control",
+  "new": "Hilton · Barron · Finance & Cost Control",
+  "note": "WHAT: Barron · Finance & Cost Control\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_ap_aging,kb_bevspot_inventory,kb_bevspot_purchases,kb_budget_vs_actual,kb_checkbook,kb_daily_revenue…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "hiltonAgentPnL01",
+  "old": "jc · Hilton · Barron · Finance & Cost Control",
+  "new": "Hilton · Barron · Finance & Cost Control",
+  "note": "WHAT: Barron · Finance & Cost Control\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_ap_aging,kb_bevspot_inventory,kb_bevspot_purchases,kb_budget_vs_actual,kb_checkbook,kb_daily_revenue…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "WrsbW6u2i7qgDKL0",
+  "old": "jc · Hilton · Barron · Finance & Cost Control (v2)",
+  "new": "Hilton · Barron · Finance & Cost Control (v2)",
+  "note": "WHAT: Barron · Finance & Cost Control (v2)\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_ap_aging,kb_bevspot_inventory,kb_bevspot_purchases,kb_budget_vs_actual,kb_checkbook,kb_daily_revenue…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "WrsbW6u2i7qgDKL0",
+  "old": "jc · Hilton · Barron · Finance & Cost Control (v2)",
+  "new": "Hilton · Barron · Finance & Cost Control (v2)",
+  "note": "WHAT: Barron · Finance & Cost Control (v2)\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_ap_aging,kb_bevspot_inventory,kb_bevspot_purchases,kb_budget_vs_actual,kb_checkbook,kb_daily_revenue…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "hiltonAgentGL001",
+  "old": "jc · Hilton · Barron · General Ledger desk",
+  "new": "Hilton · Barron · General Ledger desk",
+  "note": "WHAT: Barron · General Ledger desk\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_ap_aging,kb_budget_vs_actual,kb_checkbook,kb_data_coverage,kb_folder_map,kb_get_document…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "hiltonAgentGL001",
+  "old": "jc · Hilton · Barron · General Ledger desk",
+  "new": "Hilton · Barron · General Ledger desk",
+  "note": "WHAT: Barron · General Ledger desk\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_ap_aging,kb_budget_vs_actual,kb_checkbook,kb_data_coverage,kb_folder_map,kb_get_document…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "jsZP23TNyh71kLjr",
+  "old": "jc · Hilton · Barron · General Ledger desk (v2)",
+  "new": "Hilton · Barron · General Ledger desk (v2)",
+  "note": "WHAT: Barron · General Ledger desk (v2)\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_ap_aging,kb_budget_vs_actual,kb_checkbook,kb_data_coverage,kb_folder_map,kb_get_document…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "jsZP23TNyh71kLjr",
+  "old": "jc · Hilton · Barron · General Ledger desk (v2)",
+  "new": "Hilton · Barron · General Ledger desk (v2)",
+  "note": "WHAT: Barron · General Ledger desk (v2)\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_ap_aging,kb_budget_vs_actual,kb_checkbook,kb_data_coverage,kb_folder_map,kb_get_document…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "JhgZT1rsXHk04tVY",
+  "old": "jc · Hilton · BevSpot · Catalog Builder",
+  "new": "Hilton · BevSpot · Catalog Builder",
+  "note": "WHAT: BevSpot · Catalog Builder\nCOVERS: Hilton\nRUNS: cron 0 11 * * *, manual\nOUTPUT: OneDrive, SharePoint",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "jtmPqeRzdlaHe3YT",
+  "old": "jc · Hilton · BevSpot · Export Automation (Browserless)",
+  "new": "Hilton · BevSpot · Export Automation (Browserless)",
+  "note": "WHAT: BevSpot · Export Automation (Browserless)\nCOVERS: Hilton\nRUNS: cron 0 7 * * *, manual\nOUTPUT: KB Postgres (kb_bevspot_…), OneDrive, SharePoint",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "uTPOKzcwtDUUSo3M",
+  "old": "jc · Hilton · BevSpot — Recipes & Menu Items · RETIRED 2026-10-31 (now in Export Automation)",
+  "new": "Hilton · BevSpot — Recipes & Menu Items · RETIRED 2026-10-31 (now in Export Automation)",
+  "note": "WHAT: BevSpot — Recipes & Menu Items · RETIRED 2026-10-31 (now in Export Automation)\nCOVERS: Hilton\nRUNS: daily 04:00 UTC, manual\nOUTPUT: Email, OneDrive",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "hiltonAgentRoom1",
+  "old": "jc · Hilton · Conrad · Sales & Revenue",
+  "new": "Hilton · Conrad · Sales & Revenue",
+  "note": "WHAT: Conrad · Sales & Revenue\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_booking_pace,kb_daily_revenue,kb_daily_revenue_range,kb_data_coverage,kb_estimate,kb_folder_map…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "hiltonAgentRoom1",
+  "old": "jc · Hilton · Conrad · Sales & Revenue",
+  "new": "Hilton · Conrad · Sales & Revenue",
+  "note": "WHAT: Conrad · Sales & Revenue\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_booking_pace,kb_daily_revenue,kb_daily_revenue_range,kb_data_coverage,kb_estimate,kb_folder_map…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "qg6Thleyw2zxNnZK",
+  "old": "jc · Hilton · Conrad · Sales & Revenue (v2)",
+  "new": "Hilton · Conrad · Sales & Revenue (v2)",
+  "note": "WHAT: Conrad · Sales & Revenue (v2)\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_booking_pace,kb_daily_revenue,kb_daily_revenue_range,kb_data_coverage,kb_estimate,kb_folder_map…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "qg6Thleyw2zxNnZK",
+  "old": "jc · Hilton · Conrad · Sales & Revenue (v2)",
+  "new": "Hilton · Conrad · Sales & Revenue (v2)",
+  "note": "WHAT: Conrad · Sales & Revenue (v2)\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_booking_pace,kb_daily_revenue,kb_daily_revenue_range,kb_data_coverage,kb_estimate,kb_folder_map…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "wcBGeduIKP8ohQtA",
+  "old": "jc · Hilton · Daily employee tips email — 9 AM ET",
+  "new": "Hilton · Daily employee tips email — 9 AM ET",
+  "note": "WHAT: Daily employee tips email — 9 AM ET\nCOVERS: Hilton\nRUNS: manual, cron 0 9 * * *\nOUTPUT: Email → MP@cicerohg.com, er@gemhosp.com, rajul.pillai@hilton.com",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "HZJkvXaNlstVvFiL",
+  "old": "jc · Hilton · Daily tips failure notice",
+  "new": "Hilton · Daily tips failure notice",
+  "note": "WHAT: Daily tips failure notice\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: Email → MP@cicerohg.com, er@gemhosp.com, rajul.pillai@hilton.com",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "zMzmhE3GDijBsLNc",
+  "old": "jc · Hilton · Hampton · Energy & Sustainability",
+  "new": "Hilton · Hampton · Energy & Sustainability",
+  "note": "WHAT: Hampton · Energy & Sustainability\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_gl_lines,kb_gl_totals,kb_industry_benchmark,kb_list_documents…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "zMzmhE3GDijBsLNc",
+  "old": "jc · Hilton · Hampton · Energy & Sustainability",
+  "new": "Hilton · Hampton · Energy & Sustainability",
+  "note": "WHAT: Hampton · Energy & Sustainability\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_gl_lines,kb_gl_totals,kb_industry_benchmark,kb_list_documents…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "W1P50UiUM4QykIYw",
+  "old": "jc · Hilton · Hampton · Energy & Sustainability (v2)",
+  "new": "Hilton · Hampton · Energy & Sustainability (v2)",
+  "note": "WHAT: Hampton · Energy & Sustainability (v2)\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_gl_lines,kb_gl_totals,kb_industry_benchmark,kb_list_documents…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "W1P50UiUM4QykIYw",
+  "old": "jc · Hilton · Hampton · Energy & Sustainability (v2)",
+  "new": "Hilton · Hampton · Energy & Sustainability (v2)",
+  "note": "WHAT: Hampton · Energy & Sustainability (v2)\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_gl_lines,kb_gl_totals,kb_industry_benchmark,kb_list_documents…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "Na17lDeSFFp4oqon",
+  "old": "jc · Hilton · Inbox Filer (BevSpot & M3)",
+  "new": "Hilton · Inbox Filer (BevSpot & M3)",
+  "note": "WHAT: Inbox Filer (BevSpot & M3)\nCOVERS: Hilton\nRUNS: cron */30 * * * *\nOUTPUT: OneDrive, SharePoint",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "MnGhHwN139dV5OrI",
+  "old": "jc · Hilton · Kathy · Rooms & Housekeeping Ops",
+  "new": "Hilton · Kathy · Rooms & Housekeeping Ops",
+  "note": "WHAT: Kathy · Rooms & Housekeeping Ops\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_daily_revenue_range,kb_dept_vs_budget,kb_folder_map,kb_get_document,kb_gl_totals,kb_hk_attendants…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "MnGhHwN139dV5OrI",
+  "old": "jc · Hilton · Kathy · Rooms & Housekeeping Ops",
+  "new": "Hilton · Kathy · Rooms & Housekeeping Ops",
+  "note": "WHAT: Kathy · Rooms & Housekeeping Ops\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_daily_revenue_range,kb_dept_vs_budget,kb_folder_map,kb_get_document,kb_gl_totals,kb_hk_attendants…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "tFjxhpkv0EKn19Um",
+  "old": "jc · Hilton · Kathy · Rooms & Housekeeping Ops (v2)",
+  "new": "Hilton · Kathy · Rooms & Housekeeping Ops (v2)",
+  "note": "WHAT: Kathy · Rooms & Housekeeping Ops (v2)\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_daily_revenue_range,kb_dept_vs_budget,kb_folder_map,kb_get_document,kb_gl_totals,kb_hk_attendants…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "tFjxhpkv0EKn19Um",
+  "old": "jc · Hilton · Kathy · Rooms & Housekeeping Ops (v2)",
+  "new": "Hilton · Kathy · Rooms & Housekeeping Ops (v2)",
+  "note": "WHAT: Kathy · Rooms & Housekeeping Ops (v2)\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_daily_revenue_range,kb_dept_vs_budget,kb_folder_map,kb_get_document,kb_gl_totals,kb_hk_attendants…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "kbAgentHiltonPBI",
+  "old": "jc · Hilton · KB Agent",
+  "new": "Hilton · KB Agent",
+  "note": "WHAT: KB Agent\nCOVERS: Hilton\nRUNS: manual\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "kbAgentHiltonPBI",
+  "old": "jc · Hilton · KB Agent",
+  "new": "Hilton · KB Agent",
+  "note": "WHAT: KB Agent\nCOVERS: Hilton\nRUNS: manual\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "kbMcpHiltonPalmB",
+  "old": "jc · Hilton · KB MCP",
+  "new": "Hilton · KB MCP",
+  "note": "WHAT: KB MCP\nCOVERS: Hilton\nRUNS: MCP tool\nOUTPUT: KB Postgres (kb_bevspot_inventory,kb_bevspot_purchases,kb_bevspot_recipes,kb_bevspot_transfers,kb_daily_revenue,kb_daily_revenue_range…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "kbMcpHiltonPalmB",
+  "old": "jc · Hilton · KB MCP",
+  "new": "Hilton · KB MCP",
+  "note": "WHAT: KB MCP\nCOVERS: Hilton\nRUNS: MCP tool\nOUTPUT: KB Postgres (kb_bevspot_inventory,kb_bevspot_purchases,kb_bevspot_recipes,kb_bevspot_transfers,kb_daily_revenue,kb_daily_revenue_range…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "hiltonKbEmbed001",
+  "old": "jc · Hilton · KB – Embed new chunks (every 5 min)",
+  "new": "Hilton · KB – Embed new chunks (every 5 min)",
+  "note": "WHAT: KB – Embed new chunks (every 5 min)\nCOVERS: Hilton\nRUNS: every 5 min\nOUTPUT: KB Postgres (kb_chunks_to_embed,kb_ingest,kb_store_embeddings…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "hiltonKbEmbed001",
+  "old": "jc · Hilton · KB – Embed new chunks (every 5 min)",
+  "new": "Hilton · KB – Embed new chunks (every 5 min)",
+  "note": "WHAT: KB – Embed new chunks (every 5 min)\nCOVERS: Hilton\nRUNS: every 5 min\nOUTPUT: KB Postgres (kb_chunks_to_embed,kb_ingest,kb_store_embeddings…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "hiltonKbHybrid01",
+  "old": "jc · Hilton · KB – Hybrid Search (RAG tool)",
+  "new": "Hilton · KB – Hybrid Search (RAG tool)",
+  "note": "WHAT: KB – Hybrid Search (RAG tool)\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_rag,kb_reader…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "hiltonKbHybrid01",
+  "old": "jc · Hilton · KB – Hybrid Search (RAG tool)",
+  "new": "Hilton · KB – Hybrid Search (RAG tool)",
+  "note": "WHAT: KB – Hybrid Search (RAG tool)\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_rag,kb_rag_candidates,kb_reader…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "s3cdRPAGKCfWJbgr",
+  "old": "jc · Hilton · KB – Manager's Daily totals (email body)",
+  "new": "Hilton · KB – Manager's Daily totals (email body)",
+  "note": "WHAT: KB – Manager's Daily totals (email body)\nCOVERS: Hilton\nRUNS: cron 45 9 * * *, cron 50 7 * * *, webhook\nOUTPUT: KB Postgres (kb_ingest,kb_mgr_daily…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "YdZBO5IFrqOfP2Sv",
+  "old": "jc · Hilton · Lib · M3Labor Login Recovery",
+  "new": "Hilton · Lib · M3Labor Login Recovery",
+  "note": "WHAT: Lib · M3Labor Login Recovery\nCOVERS: Hilton\nRUNS: manual\nOUTPUT: Email",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "m3rpt0uPL0adSh4reFLd1",
+  "old": "jc · Hilton · Lib · M3Labor Upload · OneDrive",
+  "new": "Hilton · Lib · M3Labor Upload · OneDrive",
+  "note": "WHAT: Lib · M3Labor Upload · OneDrive\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: OneDrive, SharePoint",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "m3rptSPL0adAcc01",
+  "old": "jc · Hilton · Lib · M3Labor Upload · SharePoint Accounting",
+  "new": "Hilton · Lib · M3Labor Upload · SharePoint Accounting",
+  "note": "WHAT: Lib · M3Labor Upload · SharePoint Accounting\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: OneDrive, SharePoint",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "4SWcIDEp9rxxFUcQ",
+  "old": "jc · Hilton · Lib · OneDrive Upload",
+  "new": "Hilton · Lib · OneDrive Upload",
+  "note": "WHAT: Lib · OneDrive Upload\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: OneDrive, SharePoint",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "mxIwsgNXR7rdwnCh",
+  "old": "jayp · Hilton · M3 Labor · I. Actual vs Schedule Report of Housekeeping",
+  "new": "Hilton · M3 Labor · I. Actual vs Schedule Report of Housekeeping",
+  "note": "WHAT: M3 Labor · I. Actual vs Schedule Report of Housekeeping\nCOVERS: Hilton\nRUNS: manual, webhook, daily 05:00 UTC\nOUTPUT: Email → Rayza.fernandez@hilton.com, pbiahskp@gmail.com",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "cpX6nZPZ0LjX5QTa",
+  "old": "jayp · Hilton · M3 Labor · J. Actual vs Schedule Report of Engineering",
+  "new": "Hilton · M3 Labor · J. Actual vs Schedule Report of Engineering",
+  "note": "WHAT: M3 Labor · J. Actual vs Schedule Report of Engineering\nCOVERS: Hilton\nRUNS: manual, webhook, daily 05:00 UTC\nOUTPUT: Email",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "4dIxnPtHgCBYjARt",
+  "old": "jayp · Hilton · M3 Labor · K. Actual vs Schedule Report of F&B Jobs",
+  "new": "Hilton · M3 Labor · K. Actual vs Schedule Report of F&B Jobs",
+  "note": "WHAT: M3 Labor · K. Actual vs Schedule Report of F&B Jobs\nCOVERS: Hilton\nRUNS: manual, webhook, daily 05:00 UTC\nOUTPUT: Email → er@gemhosp.com",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "qgsjnyPJ5Of4cVRJ",
+  "old": "jayp · Hilton · M3 Labor · L. Actual vs Schedule Report of Front Office",
+  "new": "Hilton · M3 Labor · L. Actual vs Schedule Report of Front Office",
+  "note": "WHAT: M3 Labor · L. Actual vs Schedule Report of Front Office\nCOVERS: Hilton\nRUNS: manual, webhook, daily 05:00 UTC\nOUTPUT: Email → Rayza.fernandez@hilton.com",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "m3rptActVsSch0dulAllD",
+  "old": "jc · Hilton · M3Labor · ActVsSched · AllDepts · INACTIVE (old 2a/2p)",
+  "new": "Hilton · M3Labor · ActVsSched · AllDepts · INACTIVE (old 2a/2p)",
+  "note": "WHAT: M3Labor · ActVsSched · AllDepts · INACTIVE (old 2a/2p)\nCOVERS: Hilton\nRUNS: daily 02:00 UTC, daily 14:00 UTC, manual\nOUTPUT: Email",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "m3rpt-avs-fnb-01",
+  "old": "jc · Hilton · M3Labor · ActVsSched · FnB · Daily 2:30a",
+  "new": "Hilton · M3Labor · ActVsSched · FnB · Daily 2:30a",
+  "note": "WHAT: M3Labor · ActVsSched · FnB · Daily 2:30a\nCOVERS: Hilton\nRUNS: daily 02:00 UTC, daily 07:00 UTC, manual, webhook\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "m3rpt-avs-htl-01",
+  "old": "jc · Hilton · M3Labor · ActVsSched · Hotel · Daily 2:30a",
+  "new": "Hilton · M3Labor · ActVsSched · Hotel · Daily 2:30a",
+  "note": "WHAT: M3Labor · ActVsSched · Hotel · Daily 2:30a\nCOVERS: Hilton\nRUNS: daily 02:00 UTC, daily 07:00 UTC, manual, webhook\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "NJndD8o4jcmaH4cW",
+  "old": "jc · Hilton · M3Labor · AIDetail · AllDepts · Daily 3:20a+10:30a",
+  "new": "Hilton · M3Labor · AIDetail · AllDepts · Daily 3:20a+10:30a",
+  "note": "WHAT: M3Labor · AIDetail · AllDepts · Daily 3:20a+10:30a\nCOVERS: Hilton\nRUNS: daily 03:00 UTC, daily 10:00 UTC, manual\nOUTPUT: Email, OneDrive, SharePoint",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "m3rpt-summary-01",
+  "old": "jc · Hilton · M3Labor · LaborSummary · AllDepts · Daily 6a+8a Email",
+  "new": "Hilton · M3Labor · LaborSummary · AllDepts · Daily 6a+8a Email",
+  "note": "WHAT: M3Labor · LaborSummary · AllDepts · Daily 6a+8a Email\nCOVERS: Hilton\nRUNS: daily 06:00 UTC, daily 08:00 UTC, manual, webhook\nOUTPUT: KB Postgres (kb_ingest,kb_labor_punches…), OneDrive, Email → ek@cicerohg.com, ir@cicerohg.com, mp@cicerohg.com, rajul.pillai@hilton.com, sp@cicerohg.com",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "UrZTINqFjCFY2Wa8",
+  "old": "jc · Hilton · M3Labor · Live · AllDepts · Hourly 6a-11p",
+  "new": "Hilton · M3Labor · Live · AllDepts · Hourly 6a-11p",
+  "note": "WHAT: M3Labor · Live · AllDepts · Hourly 6a-11p\nCOVERS: Hilton\nRUNS: cron 15 6-23 * * *, manual\nOUTPUT: KB Postgres (kb_ingest,kb_labor_live,kb_labor_live_load…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "d3cmoh5Qpsrhft4T",
+  "old": "jc · Hilton · M3Labor · Login Preflight · Daily 2:10a",
+  "new": "Hilton · M3Labor · Login Preflight · Daily 2:10a",
+  "note": "WHAT: M3Labor · Login Preflight · Daily 2:10a\nCOVERS: Hilton\nRUNS: cron 10 2 * * *, cron 25 7 * * *\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "m3rpt-pd-fnb-hr-01",
+  "old": "jc · Hilton · M3Labor · PunchDetail · FnB-Hourly · Daily 2:30a",
+  "new": "Hilton · M3Labor · PunchDetail · FnB-Hourly · Daily 2:30a",
+  "note": "WHAT: M3Labor · PunchDetail · FnB-Hourly · Daily 2:30a\nCOVERS: Hilton\nRUNS: daily 02:00 UTC, daily 07:00 UTC, manual, webhook\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "m3rpt-pd-fnb-sl-01",
+  "old": "jc · Hilton · M3Labor · PunchDetail · FnB-Salary · Daily 2:30a",
+  "new": "Hilton · M3Labor · PunchDetail · FnB-Salary · Daily 2:30a",
+  "note": "WHAT: M3Labor · PunchDetail · FnB-Salary · Daily 2:30a\nCOVERS: Hilton\nRUNS: daily 02:00 UTC, daily 07:00 UTC, manual, webhook\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "m3rptPunchDetailGrpA0",
+  "old": "jc · Hilton · M3Labor · PunchDetail · GroupA · INACTIVE (old 2a/2p)",
+  "new": "Hilton · M3Labor · PunchDetail · GroupA · INACTIVE (old 2a/2p)",
+  "note": "WHAT: M3Labor · PunchDetail · GroupA · INACTIVE (old 2a/2p)\nCOVERS: Hilton\nRUNS: daily 02:00 UTC, daily 14:00 UTC, manual\nOUTPUT: Email",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "m3rptPunchDetailGrpB0",
+  "old": "jc · Hilton · M3Labor · PunchDetail · GroupB · INACTIVE (old 2a/2p)",
+  "new": "Hilton · M3Labor · PunchDetail · GroupB · INACTIVE (old 2a/2p)",
+  "note": "WHAT: M3Labor · PunchDetail · GroupB · INACTIVE (old 2a/2p)\nCOVERS: Hilton\nRUNS: daily 02:00 UTC, daily 14:00 UTC, manual\nOUTPUT: Email",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "m3rpt-pd-htl-hr-01",
+  "old": "jc · Hilton · M3Labor · PunchDetail · Hotel-Hourly · Daily 2:30a",
+  "new": "Hilton · M3Labor · PunchDetail · Hotel-Hourly · Daily 2:30a",
+  "note": "WHAT: M3Labor · PunchDetail · Hotel-Hourly · Daily 2:30a\nCOVERS: Hilton\nRUNS: daily 02:00 UTC, daily 07:00 UTC, manual, webhook\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "m3rpt-pd-htl-sl-01",
+  "old": "jc · Hilton · M3Labor · PunchDetail · Hotel-Salary · Daily 2:30a",
+  "new": "Hilton · M3Labor · PunchDetail · Hotel-Salary · Daily 2:30a",
+  "note": "WHAT: M3Labor · PunchDetail · Hotel-Salary · Daily 2:30a\nCOVERS: Hilton\nRUNS: daily 02:00 UTC, daily 07:00 UTC, manual, webhook\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "m3rpt-raw-01",
+  "old": "jc · Hilton · M3Labor · RawReports (19) · AllDepts · Daily + Sat Weekly",
+  "new": "Hilton · M3Labor · RawReports (19) · AllDepts · Daily + Sat Weekly",
+  "note": "WHAT: M3Labor · RawReports (19) · AllDepts · Daily + Sat Weekly\nCOVERS: Hilton\nRUNS: daily 03:00 UTC, daily 07:00 UTC, manual, webhook, daily 04:00 UTC\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "TCrMQtz5TxpsKG2B",
+  "old": "jc · Hilton · M3Labor · Settle · AllDepts · Daily 4a (D-2 + open punches) + 11a (D-2, D-7)",
+  "new": "Hilton · M3Labor · Settle · AllDepts · Daily 4a (D-2 + open punches) + 11a (D-2, D-7)",
+  "note": "WHAT: M3Labor · Settle · AllDepts · Daily 4a (D-2 + open punches) + 11a (D-2, D-7)\nCOVERS: Hilton\nRUNS: daily 04:00 UTC, daily 11:00 UTC, manual\nOUTPUT: KB Postgres (kb_ingest,kb_labor_punches…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "UaRgoCSPA5FfGG8t",
+  "old": "jc · Hilton · M3Labor · TEMPLATE · Browserless Export",
+  "new": "Hilton · M3Labor · TEMPLATE · Browserless Export",
+  "note": "WHAT: M3Labor · TEMPLATE · Browserless Export\nCOVERS: Hilton\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "mhmAyko1mP9KD60W",
+  "old": "jc · Hilton · Nicky · Guest Experience",
+  "new": "Hilton · Nicky · Guest Experience",
+  "note": "WHAT: Nicky · Guest Experience\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_hotel_daily,kb_list_documents,kb_pnl,kb_reader…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "mhmAyko1mP9KD60W",
+  "old": "jc · Hilton · Nicky · Guest Experience",
+  "new": "Hilton · Nicky · Guest Experience",
+  "note": "WHAT: Nicky · Guest Experience\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_guest_scores,kb_hotel_daily,kb_list_documents,kb_pnl…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "TrXaaOorxrHVl6Ts",
+  "old": "jc · Hilton · Nicky · Guest Experience (v2)",
+  "new": "Hilton · Nicky · Guest Experience (v2)",
+  "note": "WHAT: Nicky · Guest Experience (v2)\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_hotel_daily,kb_list_documents,kb_md,kb_playbook…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "TrXaaOorxrHVl6Ts",
+  "old": "jc · Hilton · Nicky · Guest Experience (v2)",
+  "new": "Hilton · Nicky · Guest Experience (v2)",
+  "note": "WHAT: Nicky · Guest Experience (v2)\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_guest_scores,kb_hotel_daily,kb_list_documents,kb_md…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "OttimateBackfill01",
+  "old": "jc · Hilton · Ottimate backfill batch (inactive)",
+  "new": "Hilton · Ottimate backfill batch (inactive)",
+  "note": "WHAT: Ottimate backfill batch (inactive)\nCOVERS: Hilton\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "OttimateDebug01",
+  "old": "jc · Hilton · Ottimate DEBUG copy (login capture)",
+  "new": "Hilton · Ottimate DEBUG copy (login capture)",
+  "note": "WHAT: Ottimate DEBUG copy (login capture)\nCOVERS: Hilton\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "OttimateDry01",
+  "old": "jc · Hilton · Ottimate DRY RUN (inactive)",
+  "new": "Hilton · Ottimate DRY RUN (inactive)",
+  "note": "WHAT: Ottimate DRY RUN (inactive)\nCOVERS: Hilton\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "OttimateExplore01",
+  "old": "jc · Hilton · Ottimate EXPLORE copy",
+  "new": "Hilton · Ottimate EXPLORE copy",
+  "note": "WHAT: Ottimate EXPLORE copy\nCOVERS: Hilton\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "OttimateFixTest01",
+  "old": "jc · Hilton · Ottimate FIXED test copy",
+  "new": "Hilton · Ottimate FIXED test copy",
+  "note": "WHAT: Ottimate FIXED test copy\nCOVERS: Hilton\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "4NXPb4IaG6Mxwb64",
+  "old": "jc · Hilton · Ottimate — Nightly Purchases → OneDrive",
+  "new": "Hilton · Ottimate — Nightly Purchases → OneDrive",
+  "note": "WHAT: Ottimate — Nightly Purchases → OneDrive\nCOVERS: Hilton\nRUNS: daily 02:00 UTC, manual, webhook\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "xImW4h9we5pgsNwG",
+  "old": "jayp · Hilton · Ottimate — Pull Invoice Lines → Data Table",
+  "new": "Hilton · Ottimate — Pull Invoice Lines → Data Table",
+  "note": "WHAT: Ottimate — Pull Invoice Lines → Data Table\nCOVERS: Hilton\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "hiltonAgentRegr1",
+  "old": "jc · Hilton · Paris · nightly regression check",
+  "new": "Hilton · Paris · nightly regression check",
+  "note": "WHAT: Paris · nightly regression check\nCOVERS: Hilton\nRUNS: cron 0 2 * * *\nOUTPUT: Email, KB Postgres (kb_ap_aging,kb_budget_detail,kb_daily_report,kb_daily_revenue_range,kb_gl_balances,kb_otb…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "hiltonAgentRegr1",
+  "old": "jc · Hilton · Paris · nightly regression check",
+  "new": "Hilton · Paris · nightly regression check",
+  "note": "WHAT: Paris · nightly regression check\nCOVERS: Hilton\nRUNS: cron 0 2 * * *\nOUTPUT: Email, KB Postgres (kb_ap_aging,kb_budget_detail,kb_daily_report,kb_daily_revenue_range,kb_gl_balances,kb_otb…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "hiltonAgentLabr1",
+  "old": "jc · Hilton · Rick · People & Labor",
+  "new": "Hilton · Rick · People & Labor",
+  "note": "WHAT: Rick · People & Labor\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_budget_vs_actual,kb_checkbook,kb_data_coverage,kb_dept_vs_budget,kb_folder_map,kb_get_document…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "hiltonAgentLabr1",
+  "old": "jc · Hilton · Rick · People & Labor",
+  "new": "Hilton · Rick · People & Labor",
+  "note": "WHAT: Rick · People & Labor\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_budget_vs_actual,kb_checkbook,kb_data_coverage,kb_dept_vs_budget,kb_folder_map,kb_get_document…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "2JXqVFwBmc22vYPk",
+  "old": "jc · Hilton · Rick · People & Labor (v2)",
+  "new": "Hilton · Rick · People & Labor (v2)",
+  "note": "WHAT: Rick · People & Labor (v2)\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_budget_vs_actual,kb_checkbook,kb_data_coverage,kb_dept_vs_budget,kb_folder_map,kb_get_document…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "2JXqVFwBmc22vYPk",
+  "old": "jc · Hilton · Rick · People & Labor (v2)",
+  "new": "Hilton · Rick · People & Labor (v2)",
+  "note": "WHAT: Rick · People & Labor (v2)\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_budget_vs_actual,kb_checkbook,kb_data_coverage,kb_dept_vs_budget,kb_folder_map,kb_get_document…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "temp-backfill-probe-01",
+  "old": "jc · Hilton · TEMP - Backfill Feasibility Probe (delete after use)",
+  "new": "Hilton · TEMP - Backfill Feasibility Probe (delete after use)",
+  "note": "WHAT: TEMP - Backfill Feasibility Probe (delete after use)\nCOVERS: Hilton\nRUNS: daily 05:00 UTC, manual, webhook\nOUTPUT: Email, OneDrive",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "temp-peek-tool-01",
+  "old": "jc · Hilton · TEMP - Peek Folder Tool (delete after use)",
+  "new": "Hilton · TEMP - Peek Folder Tool (delete after use)",
+  "note": "WHAT: TEMP - Peek Folder Tool (delete after use)\nCOVERS: Hilton\nRUNS: webhook\nOUTPUT: OneDrive",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "toastLiveHilton20261016",
+  "old": "jc · Hilton · Toast Live – Sales, Menus, Labor",
+  "new": "Hilton · Toast Live – Sales, Menus, Labor",
+  "note": "WHAT: Toast Live – Sales, Menus, Labor\nCOVERS: Hilton\nRUNS: webhook, manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "toastLiveHilton20261016",
+  "old": "jc · Hilton · Toast Live – Sales, Menus, Labor",
+  "new": "Hilton · Toast Live – Sales, Menus, Labor",
+  "note": "WHAT: Toast Live – Sales, Menus, Labor\nCOVERS: Hilton\nRUNS: webhook, manual\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "Pf1vkIZxfX7Z10Ru",
+  "old": "jc · Hilton · Toast · Backfill Legacy",
+  "new": "Hilton · Toast · Backfill Legacy",
+  "note": "WHAT: Toast · Backfill Legacy\nCOVERS: Hilton\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "Y5W4a62VlxDVsMK1",
+  "old": "jc · Hilton · Toast · Daily Email Archive",
+  "new": "Hilton · Toast · Daily Email Archive",
+  "note": "WHAT: Toast · Daily Email Archive\nCOVERS: Hilton\nRUNS: cron 0 10 * * *, manual\nOUTPUT: OneDrive",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "uuxi2bJ0sg4p2OUH",
+  "old": "jc · Hilton · Toast · Pull Business Date",
+  "new": "Hilton · Toast · Pull Business Date",
+  "note": "WHAT: Toast · Pull Business Date\nCOVERS: Hilton\nRUNS: cron 30 6 * * *\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "vbAnkORhPUdkv9Im",
+  "old": "jc · Hilton · Toast · Pull Restaurant Day (sub)",
+  "new": "Hilton · Toast · Pull Restaurant Day (sub)",
+  "note": "WHAT: Toast · Pull Restaurant Day (sub)\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: OneDrive, SharePoint",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "DnkuYYSRRFiSWGQh",
+  "old": "jc · Hilton · Toast · Reference Snapshot (weekly)",
+  "new": "Hilton · Toast · Reference Snapshot (weekly)",
+  "note": "WHAT: Toast · Reference Snapshot (weekly)\nCOVERS: Hilton\nRUNS: cron 0 7 * * 1, manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "1ent9eQhqaSMPsBR",
+  "old": "jc · Hilton · Toast · Snapshot Restaurant Config (sub)",
+  "new": "Hilton · Toast · Snapshot Restaurant Config (sub)",
+  "note": "WHAT: Toast · Snapshot Restaurant Config (sub)\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "MrMy3bzJ9dZFfF2c",
+  "old": "jc · Hilton · Toast — Backfill Missing Days (safety net)",
+  "new": "Hilton · Toast — Backfill Missing Days (safety net)",
+  "note": "WHAT: Toast — Backfill Missing Days (safety net)\nCOVERS: Hilton\nRUNS: daily 04:00 UTC, manual\nOUTPUT: OneDrive",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "ToastRecapDay01",
+  "old": "jc · Hilton · Toast — Daily Recap Per Day Folder (OneDrive)",
+  "new": "Hilton · Toast — Daily Recap Per Day Folder (OneDrive)",
+  "note": "WHAT: Toast — Daily Recap Per Day Folder (OneDrive)\nCOVERS: Hilton\nRUNS: daily 03:00 UTC, manual\nOUTPUT: Email, OneDrive",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "c9y9tIGs0eOlFAQA",
+  "old": "jc · Hilton · Toast — Nightly Sales Report → OneDrive",
+  "new": "Hilton · Toast — Nightly Sales Report → OneDrive",
+  "note": "WHAT: Toast — Nightly Sales Report → OneDrive\nCOVERS: Hilton\nRUNS: daily 02:00 UTC, daily 14:00 UTC, webhook\nOUTPUT: Email, OneDrive",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "qeqcrJexSFdlrHJy",
+  "old": "jc · Hilton · Toast — Which restaurants can Key C see? (diagnostic)",
+  "new": "Hilton · Toast — Which restaurants can Key C see? (diagnostic)",
+  "note": "WHAT: Toast — Which restaurants can Key C see? (diagnostic)\nCOVERS: Hilton\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "qeqcrJexSFdlrHJy",
+  "old": "jc · Hilton · Toast — Which restaurants can Key C see? (diagnostic)",
+  "new": "Hilton · Toast — Which restaurants can Key C see? (diagnostic)",
+  "note": "WHAT: Toast — Which restaurants can Key C see? (diagnostic)\nCOVERS: Hilton\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "hiltonAgentFnB01",
+  "old": "jc · Hilton · Waldorf · Food & Beverage",
+  "new": "Hilton · Waldorf · Food & Beverage",
+  "note": "WHAT: Waldorf · Food & Beverage\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_bevspot_inventory,kb_bevspot_purchases,kb_bevspot_recipes,kb_bevspot_transfers,kb_checkbook,kb_daily_revenue_range…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "hiltonAgentFnB01",
+  "old": "jc · Hilton · Waldorf · Food & Beverage",
+  "new": "Hilton · Waldorf · Food & Beverage",
+  "note": "WHAT: Waldorf · Food & Beverage\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_bevspot_inventory,kb_bevspot_purchases,kb_bevspot_recipes,kb_bevspot_transfers,kb_checkbook,kb_daily_revenue…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "RhTMBA9n5rWqj5Es",
+  "old": "jc · Hilton · Waldorf · Food & Beverage (v2)",
+  "new": "Hilton · Waldorf · Food & Beverage (v2)",
+  "note": "WHAT: Waldorf · Food & Beverage (v2)\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_bevspot_inventory,kb_bevspot_purchases,kb_bevspot_recipes,kb_bevspot_transfers,kb_checkbook,kb_daily_revenue_range…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "RhTMBA9n5rWqj5Es",
+  "old": "jc · Hilton · Waldorf · Food & Beverage (v2)",
+  "new": "Hilton · Waldorf · Food & Beverage (v2)",
+  "note": "WHAT: Waldorf · Food & Beverage (v2)\nCOVERS: Hilton\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_bevspot_inventory,kb_bevspot_purchases,kb_bevspot_recipes,kb_bevspot_transfers,kb_checkbook,kb_daily_revenue…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "kw6CxaXDWFlLVwtZ",
+  "old": "jc · Hilton · Watchdog · Data freshness + automation health (hourly)",
+  "new": "Hilton · Watchdog · Data freshness + automation health (hourly)",
+  "note": "WHAT: Watchdog · Data freshness + automation health (hourly)\nCOVERS: Hilton\nRUNS: cron 20 8-18 * * *, cron 30 9 * * *, webhook\nOUTPUT: Email, KB Postgres (kb_bevspot_order_lines,kb_daily_report,kb_data_issues,kb_documents,kb_feed_heartbeat,kb_files…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "cD1WQOzv7biNm1jy",
+  "old": "jc · Delta · Lib · M3Labor Upload · OneDrive",
+  "new": "Delta · Lib · M3Labor Upload · OneDrive",
+  "note": "WHAT: Lib · M3Labor Upload · OneDrive\nCOVERS: Delta\nRUNS: no trigger\nOUTPUT: OneDrive, SharePoint",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "eDzwv6KpqbQvImIp",
+  "old": "jc · Delta · Lib · M3Labor Upload · SharePoint Accounting",
+  "new": "Delta · Lib · M3Labor Upload · SharePoint Accounting",
+  "note": "WHAT: Lib · M3Labor Upload · SharePoint Accounting\nCOVERS: Delta\nRUNS: no trigger\nOUTPUT: OneDrive, SharePoint",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "5eaqOHSsCKVV9TpT",
+  "old": "jc · Delta · Lib · OneDrive Upload",
+  "new": "Delta · Lib · OneDrive Upload",
+  "note": "WHAT: Lib · OneDrive Upload\nCOVERS: Delta\nRUNS: no trigger\nOUTPUT: OneDrive, SharePoint",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "2XWyGE4w7ylxAKZi",
+  "old": "jc · Delta · M3 Labor · I. Actual vs Schedule Report of Housekeeping",
+  "new": "Delta · M3 Labor · I. Actual vs Schedule Report of Housekeeping",
+  "note": "WHAT: M3 Labor · I. Actual vs Schedule Report of Housekeeping\nCOVERS: Delta\nRUNS: manual, webhook, daily 06:00 UTC\nOUTPUT: Email → Rayza.fernandez@hilton.com, pbiahskp@gmail.com",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "18KBrjBJ0TjM4Z0o",
+  "old": "jc · Delta · M3 Labor · J. Actual vs Schedule Report of Engineering",
+  "new": "Delta · M3 Labor · J. Actual vs Schedule Report of Engineering",
+  "note": "WHAT: M3 Labor · J. Actual vs Schedule Report of Engineering\nCOVERS: Delta\nRUNS: manual, webhook, daily 06:00 UTC\nOUTPUT: Email",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "c5jGrP2RrS6lAVf1",
+  "old": "jc · Delta · M3 Labor · K. Actual vs Schedule Report of F&B Jobs",
+  "new": "Delta · M3 Labor · K. Actual vs Schedule Report of F&B Jobs",
+  "note": "WHAT: M3 Labor · K. Actual vs Schedule Report of F&B Jobs\nCOVERS: Delta\nRUNS: manual, webhook, daily 06:00 UTC\nOUTPUT: Email → er@gemhosp.com",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "cZfmMhl1RytMjGxg",
+  "old": "jc · Delta · M3 Labor · L. Actual vs Schedule Report of Front Office",
+  "new": "Delta · M3 Labor · L. Actual vs Schedule Report of Front Office",
+  "note": "WHAT: M3 Labor · L. Actual vs Schedule Report of Front Office\nCOVERS: Delta\nRUNS: manual, webhook, daily 06:00 UTC\nOUTPUT: Email → Rayza.fernandez@hilton.com",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "WKDeiiol16jP2k6m",
+  "old": "jc · Delta · M3Labor · ActVsSched · FnB · Daily 2:50a+8:05a",
+  "new": "Delta · M3Labor · ActVsSched · FnB · Daily 2:50a+8:05a",
+  "note": "WHAT: M3Labor · ActVsSched · FnB · Daily 2:50a+8:05a\nCOVERS: Delta\nRUNS: daily 02:00 UTC, daily 08:00 UTC, manual, webhook\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "QCwOox9JMp7E0L5H",
+  "old": "jc · Delta · M3Labor · ActVsSched · Hotel · Daily 2:50a+8:05a",
+  "new": "Delta · M3Labor · ActVsSched · Hotel · Daily 2:50a+8:05a",
+  "note": "WHAT: M3Labor · ActVsSched · Hotel · Daily 2:50a+8:05a\nCOVERS: Delta\nRUNS: daily 02:00 UTC, daily 08:00 UTC, manual, webhook\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "80lqR6EkUqnlGqnB",
+  "old": "jc · Delta · M3Labor · AIDetail · AllDepts · Daily 3:40a+10:50a",
+  "new": "Delta · M3Labor · AIDetail · AllDepts · Daily 3:40a+10:50a",
+  "note": "WHAT: M3Labor · AIDetail · AllDepts · Daily 3:40a+10:50a\nCOVERS: Delta\nRUNS: daily 03:00 UTC, daily 10:00 UTC, manual\nOUTPUT: Email, OneDrive, SharePoint",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "kDPlIc60cIhPihCZ",
+  "old": "jc · Delta · M3Labor · LaborSummary · AllDepts · Daily 6:20a+8:20a (stored, no email)",
+  "new": "Delta · M3Labor · LaborSummary · AllDepts · Daily 6:20a+8:20a (stored, no email)",
+  "note": "WHAT: M3Labor · LaborSummary · AllDepts · Daily 6:20a+8:20a (stored, no email)\nCOVERS: Delta\nRUNS: daily 06:00 UTC, daily 08:00 UTC, manual, webhook\nOUTPUT: OneDrive, SharePoint, Email → ir@cicerohg.com, mp@cicerohg.com, rajul.pillai@hilton.com, sp@cicerohg.com",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "NUknWIm4rka3zxFB",
+  "old": "jc · Delta · M3Labor · Live · AllDepts · Hourly :35 6a-11p",
+  "new": "Delta · M3Labor · Live · AllDepts · Hourly :35 6a-11p",
+  "note": "WHAT: M3Labor · Live · AllDepts · Hourly :35 6a-11p\nCOVERS: Delta\nRUNS: cron 35 6-23 * * *, manual\nOUTPUT: KB Postgres (kb_ingest,kb_labor_live,kb_labor_live_load…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "kP3iSiJGL4TPxmXT",
+  "old": "jc · Delta · M3Labor · PunchDetail · FnB-Hourly · Daily 2:50a+8:05a",
+  "new": "Delta · M3Labor · PunchDetail · FnB-Hourly · Daily 2:50a+8:05a",
+  "note": "WHAT: M3Labor · PunchDetail · FnB-Hourly · Daily 2:50a+8:05a\nCOVERS: Delta\nRUNS: daily 02:00 UTC, daily 08:00 UTC, manual, webhook\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "t3fZmRY2JYwNjz1b",
+  "old": "jc · Delta · M3Labor · PunchDetail · FnB-Salary · Daily 2:50a+8:05a",
+  "new": "Delta · M3Labor · PunchDetail · FnB-Salary · Daily 2:50a+8:05a",
+  "note": "WHAT: M3Labor · PunchDetail · FnB-Salary · Daily 2:50a+8:05a\nCOVERS: Delta\nRUNS: daily 02:00 UTC, daily 08:00 UTC, manual, webhook\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "7B2B0DVbffBqUQ47",
+  "old": "jc · Delta · M3Labor · PunchDetail · Hotel-Hourly · Daily 2:50a+8:05a",
+  "new": "Delta · M3Labor · PunchDetail · Hotel-Hourly · Daily 2:50a+8:05a",
+  "note": "WHAT: M3Labor · PunchDetail · Hotel-Hourly · Daily 2:50a+8:05a\nCOVERS: Delta\nRUNS: daily 02:00 UTC, daily 08:00 UTC, manual, webhook\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "gzspWvhvemn8Pw7d",
+  "old": "jc · Delta · M3Labor · PunchDetail · Hotel-Salary · Daily 2:50a+8:05a",
+  "new": "Delta · M3Labor · PunchDetail · Hotel-Salary · Daily 2:50a+8:05a",
+  "note": "WHAT: M3Labor · PunchDetail · Hotel-Salary · Daily 2:50a+8:05a\nCOVERS: Delta\nRUNS: daily 02:00 UTC, daily 08:00 UTC, manual, webhook\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "M7LfVgYdtZsnrD2e",
+  "old": "jc · Delta · M3Labor · RawReports (19) · AllDepts · Daily + Sat Weekly",
+  "new": "Delta · M3Labor · RawReports (19) · AllDepts · Daily + Sat Weekly",
+  "note": "WHAT: M3Labor · RawReports (19) · AllDepts · Daily + Sat Weekly\nCOVERS: Delta\nRUNS: daily 03:00 UTC, daily 07:00 UTC, manual, webhook, daily 04:00 UTC\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "deltaNightAuditDryRunTest1",
+  "old": "jc · Delta · Night Audit · DRY RUN discovery test (DELETE AFTER USE)",
+  "new": "Delta · Night Audit · DRY RUN discovery test (DELETE AFTER USE)",
+  "note": "WHAT: Night Audit · DRY RUN discovery test (DELETE AFTER USE)\nCOVERS: Delta\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "deltaNightAuditLiveTest1",
+  "old": "jc · Delta · Night Audit · Group mailbox → SharePoint (DRAFT)",
+  "new": "Delta · Night Audit · Group mailbox → SharePoint (DRAFT)",
+  "note": "WHAT: Night Audit · Group mailbox → SharePoint (DRAFT)\nCOVERS: Delta\nRUNS: cron 0 8 * * *, manual\nOUTPUT: OneDrive, SharePoint",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "SzZ9LECZ9plBNEYt",
+  "old": "jc · DoubleTree · Lib · M3Labor Upload · OneDrive",
+  "new": "DoubleTree · Lib · M3Labor Upload · OneDrive",
+  "note": "WHAT: Lib · M3Labor Upload · OneDrive\nCOVERS: DoubleTree\nRUNS: no trigger\nOUTPUT: OneDrive, SharePoint",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "Lhv8niBAt1D5K4Dk",
+  "old": "jc · DoubleTree · Lib · M3Labor Upload · SharePoint Accounting",
+  "new": "DoubleTree · Lib · M3Labor Upload · SharePoint Accounting",
+  "note": "WHAT: Lib · M3Labor Upload · SharePoint Accounting\nCOVERS: DoubleTree\nRUNS: no trigger\nOUTPUT: OneDrive, SharePoint",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "3MCErTb08n9CAWOI",
+  "old": "jc · DoubleTree · Lib · OneDrive Upload",
+  "new": "DoubleTree · Lib · OneDrive Upload",
+  "note": "WHAT: Lib · OneDrive Upload\nCOVERS: DoubleTree\nRUNS: no trigger\nOUTPUT: OneDrive, SharePoint",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "hA6BvLY0TxJOBhvZ",
+  "old": "jc · DoubleTree · M3 Labor · I. Actual vs Schedule Report of Housekeeping",
+  "new": "DoubleTree · M3 Labor · I. Actual vs Schedule Report of Housekeeping",
+  "note": "WHAT: M3 Labor · I. Actual vs Schedule Report of Housekeeping\nCOVERS: DoubleTree\nRUNS: manual, webhook, daily 06:00 UTC\nOUTPUT: Email → Rayza.fernandez@hilton.com, pbiahskp@gmail.com",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "FiOxJYADv7SpAvMn",
+  "old": "jc · DoubleTree · M3 Labor · J. Actual vs Schedule Report of Engineering",
+  "new": "DoubleTree · M3 Labor · J. Actual vs Schedule Report of Engineering",
+  "note": "WHAT: M3 Labor · J. Actual vs Schedule Report of Engineering\nCOVERS: DoubleTree\nRUNS: manual, webhook, daily 06:00 UTC\nOUTPUT: Email",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "QIbDChx0vnYubbC5",
+  "old": "jc · DoubleTree · M3 Labor · K. Actual vs Schedule Report of F&B Jobs",
+  "new": "DoubleTree · M3 Labor · K. Actual vs Schedule Report of F&B Jobs",
+  "note": "WHAT: M3 Labor · K. Actual vs Schedule Report of F&B Jobs\nCOVERS: DoubleTree\nRUNS: manual, webhook, daily 06:00 UTC\nOUTPUT: Email → er@gemhosp.com",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "PT4qMOKXMZcL64dG",
+  "old": "jc · DoubleTree · M3 Labor · L. Actual vs Schedule Report of Front Office",
+  "new": "DoubleTree · M3 Labor · L. Actual vs Schedule Report of Front Office",
+  "note": "WHAT: M3 Labor · L. Actual vs Schedule Report of Front Office\nCOVERS: DoubleTree\nRUNS: manual, webhook, daily 06:00 UTC\nOUTPUT: Email → Rayza.fernandez@hilton.com",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "qGDq7dYSYuO3yAhv",
+  "old": "jc · DoubleTree · M3Labor · ActVsSched · FnB · Daily 3:10a+8:25a",
+  "new": "DoubleTree · M3Labor · ActVsSched · FnB · Daily 3:10a+8:25a",
+  "note": "WHAT: M3Labor · ActVsSched · FnB · Daily 3:10a+8:25a\nCOVERS: DoubleTree\nRUNS: daily 03:00 UTC, daily 08:00 UTC, manual, webhook\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "eYbMk6jmvOxl1uu1",
+  "old": "jc · DoubleTree · M3Labor · ActVsSched · Hotel · Daily 3:10a+8:25a",
+  "new": "DoubleTree · M3Labor · ActVsSched · Hotel · Daily 3:10a+8:25a",
+  "note": "WHAT: M3Labor · ActVsSched · Hotel · Daily 3:10a+8:25a\nCOVERS: DoubleTree\nRUNS: daily 03:00 UTC, daily 08:00 UTC, manual, webhook\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "ISqgaBVb3Z0LQT5f",
+  "old": "jc · DoubleTree · M3Labor · AIDetail · AllDepts · Daily 4:00a+11:10a",
+  "new": "DoubleTree · M3Labor · AIDetail · AllDepts · Daily 4:00a+11:10a",
+  "note": "WHAT: M3Labor · AIDetail · AllDepts · Daily 4:00a+11:10a\nCOVERS: DoubleTree\nRUNS: daily 04:00 UTC, daily 11:00 UTC, manual\nOUTPUT: Email, OneDrive, SharePoint",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "O3TQ8JEc34gqfJvT",
+  "old": "jc · DoubleTree · M3Labor · LaborSummary · AllDepts · Daily 6:40a+8:40a (email Fadi/Martin/Tosh)",
+  "new": "DoubleTree · M3Labor · LaborSummary · AllDepts · Daily 6:40a+8:40a (email Fadi/Martin/Tosh)",
+  "note": "WHAT: M3Labor · LaborSummary · AllDepts · Daily 6:40a+8:40a (email Fadi/Martin/Tosh)\nCOVERS: DoubleTree\nRUNS: daily 06:00 UTC, daily 08:00 UTC, manual, webhook\nOUTPUT: OneDrive, SharePoint, Email → FO@cicerohg.com, MP@cicerohg.com, SP@cicerohg.com, mp@cicerohg.com",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "nSSPf9a1ds4u6PQU",
+  "old": "jc · DoubleTree · M3Labor · Live · AllDepts · Hourly :55 6a-11p",
+  "new": "DoubleTree · M3Labor · Live · AllDepts · Hourly :55 6a-11p",
+  "note": "WHAT: M3Labor · Live · AllDepts · Hourly :55 6a-11p\nCOVERS: DoubleTree\nRUNS: cron 55 6-23 * * *, manual\nOUTPUT: KB Postgres (kb_ingest,kb_labor_live,kb_labor_live_load…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "hU6ztKpBpRC3UeGV",
+  "old": "jc · DoubleTree · M3Labor · PunchDetail · FnB-Hourly · Daily 3:10a+8:25a",
+  "new": "DoubleTree · M3Labor · PunchDetail · FnB-Hourly · Daily 3:10a+8:25a",
+  "note": "WHAT: M3Labor · PunchDetail · FnB-Hourly · Daily 3:10a+8:25a\nCOVERS: DoubleTree\nRUNS: daily 03:00 UTC, daily 08:00 UTC, manual, webhook\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "OYwpHbM1azyUycY2",
+  "old": "jc · DoubleTree · M3Labor · PunchDetail · FnB-Salary · Daily 3:10a+8:25a",
+  "new": "DoubleTree · M3Labor · PunchDetail · FnB-Salary · Daily 3:10a+8:25a",
+  "note": "WHAT: M3Labor · PunchDetail · FnB-Salary · Daily 3:10a+8:25a\nCOVERS: DoubleTree\nRUNS: daily 03:00 UTC, daily 08:00 UTC, manual, webhook\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "vbz9pZOnxvswdrQN",
+  "old": "jc · DoubleTree · M3Labor · PunchDetail · Hotel-Hourly · Daily 3:10a+8:25a",
+  "new": "DoubleTree · M3Labor · PunchDetail · Hotel-Hourly · Daily 3:10a+8:25a",
+  "note": "WHAT: M3Labor · PunchDetail · Hotel-Hourly · Daily 3:10a+8:25a\nCOVERS: DoubleTree\nRUNS: daily 03:00 UTC, daily 08:00 UTC, manual, webhook\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "1zjOIfd3UqKwrq8j",
+  "old": "jc · DoubleTree · M3Labor · PunchDetail · Hotel-Salary · Daily 3:10a+8:25a",
+  "new": "DoubleTree · M3Labor · PunchDetail · Hotel-Salary · Daily 3:10a+8:25a",
+  "note": "WHAT: M3Labor · PunchDetail · Hotel-Salary · Daily 3:10a+8:25a\nCOVERS: DoubleTree\nRUNS: daily 03:00 UTC, daily 08:00 UTC, manual, webhook\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "VLDjAUv24zez5pig",
+  "old": "jc · DoubleTree · M3Labor · RawReports (19) · AllDepts · Daily + Sat Weekly",
+  "new": "DoubleTree · M3Labor · RawReports (19) · AllDepts · Daily + Sat Weekly",
+  "note": "WHAT: M3Labor · RawReports (19) · AllDepts · Daily + Sat Weekly\nCOVERS: DoubleTree\nRUNS: daily 03:00 UTC, daily 07:00 UTC, manual, webhook, daily 05:00 UTC\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "NH1v5YQLO49XugEF",
+  "old": "jc · DoubleTree · Toast+M3 · F&B hourly pay + tips email · Daily 9:30a (webhook from dt-fnb-daily.timer)",
+  "new": "DoubleTree · Toast+M3 · F&B hourly pay + tips email · Daily 9:30a (webhook from dt-fnb-daily.timer)",
+  "note": "WHAT: Toast+M3 · F&B hourly pay + tips email · Daily 9:30a (webhook from dt-fnb-daily.timer)\nCOVERS: DoubleTree\nRUNS: webhook\nOUTPUT: Email → FO@cicerohg.com, MP@cicerohg.com, SP@cicerohg.com",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "xxl2Ra8SyRmw36EL",
+  "old": "jc · Cicero HG · CHG - Attachment Automation Preflight",
+  "new": "Cicero · CHG - Attachment Automation Preflight",
+  "note": "WHAT: CHG - Attachment Automation Preflight\nCOVERS: Cicero (company-wide)\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "chgAlert20261006",
+  "old": "jc · Cicero HG · CHG - Attachment Failure Alerts to IT",
+  "new": "Cicero · CHG - Attachment Failure Alerts to IT",
+  "note": "WHAT: CHG - Attachment Failure Alerts to IT\nCOVERS: Cicero (company-wide)\nRUNS: manual\nOUTPUT: Email",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "w0JACifoQd5gShdp",
+  "old": "jc · Cicero HG · CHG - Collect Company Mail Attachments",
+  "new": "Cicero · CHG - Collect Company Mail Attachments",
+  "note": "WHAT: CHG - Collect Company Mail Attachments\nCOVERS: Cicero (company-wide)\nRUNS: cron */15 * * * *, manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "chgE2ESend20261006",
+  "old": "jc · Cicero HG · CHG - Controlled E2E Test Sender",
+  "new": "Cicero · CHG - Controlled E2E Test Sender",
+  "note": "WHAT: CHG - Controlled E2E Test Sender\nCOVERS: Cicero (company-wide)\nRUNS: manual\nOUTPUT: Email → rp@cicerohg.com",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "tmGRp76UB9SkYipA",
+  "old": "jc · Cicero HG · CHG - Controlled Production Alert Test",
+  "new": "Cicero · CHG - Controlled Production Alert Test",
+  "note": "WHAT: CHG - Controlled Production Alert Test\nCOVERS: Cicero (company-wide)\nRUNS: cron * * * * *\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "36EliPBStWeRmiU3",
+  "old": "jc · Cicero HG · CHG - File SharePoint Documents Every 2 Hours",
+  "new": "Cicero · CHG - File SharePoint Documents Every 2 Hours",
+  "note": "WHAT: CHG - File SharePoint Documents Every 2 Hours\nCOVERS: Cicero (company-wide)\nRUNS: cron 0 */2 * * *, manual\nOUTPUT: Email",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "chgHealthAlert26",
+  "old": "jc · Cicero HG · CHG - Health Failure Alert to IT",
+  "new": "Cicero · CHG - Health Failure Alert to IT",
+  "note": "WHAT: CHG - Health Failure Alert to IT\nCOVERS: Cicero (company-wide)\nRUNS: manual\nOUTPUT: Email",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "bdkRPG8K38vWHUgr",
+  "old": "jc · Cicero HG · CHG · Native · Classify (dry-run)",
+  "new": "Cicero · CHG · Native · Classify (dry-run)",
+  "note": "WHAT: CHG · Native · Classify (dry-run)\nCOVERS: Cicero (company-wide)\nRUNS: cron */15 * * * *, manual\nOUTPUT: KB Postgres, SharePoint",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "YZyLqleUZa4Daju8",
+  "old": "jc · Cicero HG · CHG · Native · Collect (dry-run)",
+  "new": "Cicero · CHG · Native · Collect (dry-run)",
+  "note": "WHAT: CHG · Native · Collect (dry-run)\nCOVERS: Cicero (company-wide)\nRUNS: cron */15 * * * *, manual\nOUTPUT: KB Postgres, SharePoint",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "GnPhZnTMtqMYBbB6",
+  "old": "jc · Cicero HG · GL Report - manual, OneDrive in, Excel out",
+  "new": "Cicero · GL Report - manual, OneDrive in, Excel out",
+  "note": "WHAT: GL Report - manual, OneDrive in, Excel out\nCOVERS: Cicero (company-wide)\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "itMailboxCatg01",
+  "old": "jc · Cicero HG · IT Mailbox - Categorize Emails (it@cicerohg.com)",
+  "new": "Cicero · IT Mailbox - Categorize Emails (it@cicerohg.com)",
+  "note": "WHAT: IT Mailbox - Categorize Emails (it@cicerohg.com)\nCOVERS: Cicero (company-wide)\nRUNS: manual\nOUTPUT: Email",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "kbGptRestApi0001",
+  "old": "jc · Cicero HG · KB API – ChatGPT Actions (all businesses)",
+  "new": "Cicero · KB API – ChatGPT Actions (all businesses)",
+  "note": "WHAT: KB API – ChatGPT Actions (all businesses)\nCOVERS: Cicero (company-wide)\nRUNS: webhook\nOUTPUT: KB Postgres (kb_dept_vs_budget,kb_documents,kb_folder_map,kb_get_document,kb_list_documents,kb_reader…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "kbGptRestApi0001",
+  "old": "jc · Cicero HG · KB API – ChatGPT Actions (all businesses)",
+  "new": "Cicero · KB API – ChatGPT Actions (all businesses)",
+  "note": "WHAT: KB API – ChatGPT Actions (all businesses)\nCOVERS: Cicero (company-wide)\nRUNS: webhook\nOUTPUT: KB Postgres (kb_dept_vs_budget,kb_documents,kb_folder_map,kb_get_document,kb_hidden_businesses,kb_list_documents…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "kbMcpAdmin000001",
+  "old": "jc · Cicero HG · KB MCP – all businesses",
+  "new": "Cicero · KB MCP – all businesses",
+  "note": "WHAT: KB MCP – all businesses\nCOVERS: Cicero (company-wide)\nRUNS: MCP tool\nOUTPUT: KB Postgres (kb_documents,kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "kbMcpAdmin000001",
+  "old": "jc · Cicero HG · KB MCP – all businesses",
+  "new": "Cicero · KB MCP – all businesses",
+  "note": "WHAT: KB MCP – all businesses\nCOVERS: Cicero (company-wide)\nRUNS: MCP tool\nOUTPUT: KB Postgres (kb_documents,kb_folder_map,kb_get_document,kb_hidden_businesses,kb_list_documents,kb_reader…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "kbSharePointSync",
+  "old": "jc · Cicero HG · KB – SharePoint Sync",
+  "new": "Cicero · KB – SharePoint Sync",
+  "note": "WHAT: KB – SharePoint Sync\nCOVERS: Cicero (company-wide)\nRUNS: every 15 min, manual\nOUTPUT: KB Postgres (kb_apply_delta,kb_claim_batch,kb_ingest,kb_settings,kb_sources…), OneDrive, SharePoint",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "kbSharePointSync",
+  "old": "jc · Cicero HG · KB – SharePoint Sync",
+  "new": "Cicero · KB – SharePoint Sync",
+  "note": "WHAT: KB – SharePoint Sync\nCOVERS: Cicero (company-wide)\nRUNS: every 15 min, manual\nOUTPUT: KB Postgres (kb_apply_delta,kb_claim_batch,kb_exclude_patterns,kb_ingest,kb_settings,kb_sources…), OneDrive, SharePoint",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "DZ0txmCYxv3ByQSv",
+  "old": "jc · Cicero HG · My workflow",
+  "new": "Cicero · My workflow",
+  "note": "WHAT: My workflow\nCOVERS: Cicero (company-wide)\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "ufpnPBgng9wKQtek",
+  "old": "jc · Cicero HG · OneDrive File to Markdown Converter",
+  "new": "Cicero · OneDrive File to Markdown Converter",
+  "note": "WHAT: OneDrive File to Markdown Converter\nCOVERS: Cicero (company-wide)\nRUNS: no trigger\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "qboCompanyReadOnly261019",
+  "old": "jc · Cicero HG · QuickBooks - Company reporting (read-only)",
+  "new": "Cicero · QuickBooks - Company reporting (read-only)",
+  "note": "WHAT: QuickBooks - Company reporting (read-only)\nCOVERS: Cicero (company-wide)\nRUNS: no trigger\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "qboCompanyReadOnly261019",
+  "old": "jc · Cicero HG · QuickBooks - Company reporting (read-only)",
+  "new": "Cicero · QuickBooks - Company reporting (read-only)",
+  "note": "WHAT: QuickBooks - Company reporting (read-only)\nCOVERS: Cicero (company-wide)\nRUNS: no trigger\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "qboCompanyDirectory261019",
+  "old": "jc · Cicero HG · QuickBooks - Connected company directory",
+  "new": "Cicero · QuickBooks - Connected company directory",
+  "note": "WHAT: QuickBooks - Connected company directory\nCOVERS: Cicero (company-wide)\nRUNS: no trigger\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "qboCompanyDirectory261019",
+  "old": "jc · Cicero HG · QuickBooks - Connected company directory",
+  "new": "Cicero · QuickBooks - Connected company directory",
+  "note": "WHAT: QuickBooks - Connected company directory\nCOVERS: Cicero (company-wide)\nRUNS: no trigger\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "qboIntegrationVerify261019",
+  "old": "jc · Cicero HG · QuickBooks - Read-only integration verification (manual)",
+  "new": "Cicero · QuickBooks - Read-only integration verification (manual)",
+  "note": "WHAT: QuickBooks - Read-only integration verification (manual)\nCOVERS: Cicero (company-wide)\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "qboIntegrationVerify261019",
+  "old": "jc · Cicero HG · QuickBooks - Read-only integration verification (manual)",
+  "new": "Cicero · QuickBooks - Read-only integration verification (manual)",
+  "note": "WHAT: QuickBooks - Read-only integration verification (manual)\nCOVERS: Cicero (company-wide)\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "qboSandboxVerify20261019",
+  "old": "jc · Cicero HG · QuickBooks - SANDBOX connection verification (manual)",
+  "new": "Cicero · QuickBooks - SANDBOX connection verification (manual)",
+  "note": "WHAT: QuickBooks - SANDBOX connection verification (manual)\nCOVERS: Cicero (company-wide)\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "qboSandboxVerify20261019",
+  "old": "jc · Cicero HG · QuickBooks - SANDBOX connection verification (manual)",
+  "new": "Cicero · QuickBooks - SANDBOX connection verification (manual)",
+  "note": "WHAT: QuickBooks - SANDBOX connection verification (manual)\nCOVERS: Cicero (company-wide)\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "qckoM4ltpEPH4Utb",
+  "old": "jc · Cicero HG · Smart Memory - Document This",
+  "new": "Cicero · Smart Memory - Document This",
+  "note": "WHAT: Smart Memory - Document This\nCOVERS: Cicero (company-wide)\nRUNS: no trigger\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "qckoM4ltpEPH4Utb",
+  "old": "jc · Cicero HG · Smart Memory - Document This",
+  "new": "Cicero · Smart Memory - Document This",
+  "note": "WHAT: Smart Memory - Document This\nCOVERS: Cicero (company-wide)\nRUNS: no trigger\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "HERr7uNmn7ofridv",
+  "old": "jc · Cicero HG · Spaces credential test",
+  "new": "Cicero · Spaces credential test",
+  "note": "WHAT: Spaces credential test\nCOVERS: Cicero (company-wide)\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "tmpItDocsUpld001",
+  "old": "jc · Cicero HG · TEMP - IT Docs upload (delete after use)",
+  "new": "Cicero · TEMP - IT Docs upload (delete after use)",
+  "note": "WHAT: TEMP - IT Docs upload (delete after use)\nCOVERS: Cicero (company-wide)\nRUNS: manual\nOUTPUT: OneDrive, SharePoint",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "tmpItDocsDry0001",
+  "old": "jc · Cicero HG · TEMP - IT Docs upload DRY (delete after use)",
+  "new": "Cicero · TEMP - IT Docs upload DRY (delete after use)",
+  "note": "WHAT: TEMP - IT Docs upload DRY (delete after use)\nCOVERS: Cicero (company-wide)\nRUNS: manual\nOUTPUT: OneDrive, SharePoint",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "itMailboxProbe1",
+  "old": "jc · Cicero HG · TEMP probe - mailbox size (read only)",
+  "new": "Cicero · TEMP probe - mailbox size (read only)",
+  "note": "WHAT: TEMP probe - mailbox size (read only)\nCOVERS: Cicero (company-wide)\nRUNS: manual\nOUTPUT: Email",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "CKL4KoKxXIiD2Baz",
+  "old": "jc · Cicero HG · Temp Stick – Full API",
+  "new": "Cicero · Temp Stick – Full API",
+  "note": "WHAT: Temp Stick – Full API\nCOVERS: Cicero (company-wide)\nRUNS: no trigger\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "CKL4KoKxXIiD2Baz",
+  "old": "jc · Cicero HG · Temp Stick – Full API",
+  "new": "Cicero · Temp Stick – Full API",
+  "note": "WHAT: Temp Stick – Full API\nCOVERS: Cicero (company-wide)\nRUNS: no trigger\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "odListTmp000001",
+  "old": "jc · Cicero HG · TMP - OneDrive folder listing (read-only)",
+  "new": "Cicero · TMP - OneDrive folder listing (read-only)",
+  "note": "WHAT: TMP - OneDrive folder listing (read-only)\nCOVERS: Cicero (company-wide)\nRUNS: manual\nOUTPUT: OneDrive",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "toastConnectionHealth20261020",
+  "old": "jc · Cicero HG · Toast — Connection health (no Toast API calls)",
+  "new": "Cicero · Toast — Connection health (no Toast API calls)",
+  "note": "WHAT: Toast — Connection health (no Toast API calls)\nCOVERS: Cicero (company-wide)\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "toastConnectionHealth20261020",
+  "old": "jc · Cicero HG · Toast — Connection health (no Toast API calls)",
+  "new": "Cicero · Toast — Connection health (no Toast API calls)",
+  "note": "WHAT: Toast — Connection health (no Toast API calls)\nCOVERS: Cicero (company-wide)\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "toastSharedAuth20261020",
+  "old": "jc · Cicero HG · Toast — Shared authentication (private cache)",
+  "new": "Cicero · Toast — Shared authentication (private cache)",
+  "note": "WHAT: Toast — Shared authentication (private cache)\nCOVERS: Cicero (company-wide)\nRUNS: no trigger\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5679",
+  "id": "toastSharedAuth20261020",
+  "old": "jc · Cicero HG · Toast — Shared authentication (private cache)",
+  "new": "Cicero · Toast — Shared authentication (private cache)",
+  "note": "WHAT: Toast — Shared authentication (private cache)\nCOVERS: Cicero (company-wide)\nRUNS: no trigger\nOUTPUT: in-workflow / tool response only",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "HkkEyoPnwgkLTQa8",
+  "old": "jc · Cicero HG · zz · runtime smoke test (delete me)",
+  "new": "Cicero · zz · runtime smoke test (delete me)",
+  "note": "WHAT: zz · runtime smoke test (delete me)\nCOVERS: Cicero (company-wide)\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "CJVTXlHcc294vuTF",
+  "old": "jc · Cicero HG · ⚠️ Automation Failure Response (AI)",
+  "new": "Cicero · ⚠️ Automation Failure Response (AI)",
+  "note": "WHAT: ⚠️ Automation Failure Response (AI)\nCOVERS: Cicero (company-wide)\nRUNS: no trigger\nOUTPUT: Email",
+  "active": true
+ },
+ {
+  "inst": "5679",
+  "id": "CJVTXlHcc294vuTF",
+  "old": "jc · Cicero HG · ⚠️ Automation Failure Response (AI)",
+  "new": "Cicero · ⚠️ Automation Failure Response (AI)",
+  "note": "WHAT: ⚠️ Automation Failure Response (AI)\nCOVERS: Cicero (company-wide)\nRUNS: no trigger\nOUTPUT: Email",
+  "active": true
+ },
+ {
+  "inst": "5679",
+  "id": "2HPX4VF7DCYsdeIE",
+  "old": "Paris · Access · directory lookup + invite email",
+  "new": "Paris · Access · directory lookup + invite email",
+  "note": "WHAT: Access · directory lookup + invite email\nCOVERS: Access\nRUNS: webhook\nOUTPUT: Email",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "kbAgentAdelina00",
+  "old": "jc · Adelina · KB Agent",
+  "new": "Adelina · KB Agent",
+  "note": "WHAT: KB Agent\nCOVERS: Adelina\nRUNS: manual\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "kbAgentAdelina00",
+  "old": "jc · Adelina · KB Agent",
+  "new": "Adelina · KB Agent",
+  "note": "WHAT: KB Agent\nCOVERS: Adelina\nRUNS: manual\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "kbMcpAdelina0000",
+  "old": "jc · Adelina · KB MCP",
+  "new": "Adelina · KB MCP",
+  "note": "WHAT: KB MCP\nCOVERS: Adelina\nRUNS: MCP tool\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "kbMcpAdelina0000",
+  "old": "jc · Adelina · KB MCP",
+  "new": "Adelina · KB MCP",
+  "note": "WHAT: KB MCP\nCOVERS: Adelina\nRUNS: MCP tool\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "poioohdT6jbid59x",
+  "old": "Backfill DTWDF STR Reports to SharePoint",
+  "new": "Backfill DTWDF STR Reports to SharePoint",
+  "note": "WHAT: Backfill DTWDF STR Reports to SharePoint\nCOVERS: Backfill DTWDF STR Reports to SharePoint\nRUNS: manual\nOUTPUT: Email → kk@cicerohg.com",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "lU9dRovlYm08n213",
+  "old": "Backfill DTWDF STR Reports to SharePoint (Graph app-only)",
+  "new": "Backfill DTWDF STR Reports to SharePoint (Graph app-only)",
+  "note": "WHAT: Backfill DTWDF STR Reports to SharePoint (Graph app-only)\nCOVERS: Backfill DTWDF STR Reports to SharePoint (Graph app-only)\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "kbAgentBellBistr",
+  "old": "jc · Bell Bistro · KB Agent",
+  "new": "Bell Bistro · KB Agent",
+  "note": "WHAT: KB Agent\nCOVERS: Bell Bistro\nRUNS: manual\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "kbAgentBellBistr",
+  "old": "jc · Bell Bistro · KB Agent",
+  "new": "Bell Bistro · KB Agent",
+  "note": "WHAT: KB Agent\nCOVERS: Bell Bistro\nRUNS: manual\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "kbMcpBellBistro0",
+  "old": "jc · Bell Bistro · KB MCP",
+  "new": "Bell Bistro · KB MCP",
+  "note": "WHAT: KB MCP\nCOVERS: Bell Bistro\nRUNS: MCP tool\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "kbMcpBellBistro0",
+  "old": "jc · Bell Bistro · KB MCP",
+  "new": "Bell Bistro · KB MCP",
+  "note": "WHAT: KB MCP\nCOVERS: Bell Bistro\nRUNS: MCP tool\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "DVuSAZMyjln3uwjD",
+  "old": "_TMP · Blob backfill · Hilton OneDrive (Toast/Ottimate/BevSpot)",
+  "new": "_TMP · Blob backfill · Hilton OneDrive (Toast/Ottimate/BevSpot)",
+  "note": "WHAT: Blob backfill · Hilton OneDrive (Toast/Ottimate/BevSpot)\nCOVERS: Blob backfill\nRUNS: manual\nOUTPUT: OneDrive, SharePoint",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "QKg1bRrexN90cHTV",
+  "old": "Chat 9876f5ad-756e-42f7-a71a-4781cd1d14f3",
+  "new": "Chat 9876f5ad-756e-42f7-a71a-4781cd1d14f3",
+  "note": "WHAT: Chat 9876f5ad-756e-42f7-a71a-4781cd1d14f3\nCOVERS: Chat 9876f5ad-756e-42f7-a71a-4781cd1d14f3\nRUNS: no trigger\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "LBBEs8Nv387mFdzc",
+  "old": "jc · Delta Novi · TEMP probe - group mailbox read (read only)",
+  "new": "Delta Novi · TEMP probe - group mailbox read (read only)",
+  "note": "WHAT: TEMP probe - group mailbox read (read only)\nCOVERS: Delta Novi\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "LBBEs8Nv387mFdzc",
+  "old": "jc · Delta Novi · TEMP probe - group mailbox read (read only)",
+  "new": "Delta Novi · TEMP probe - group mailbox read (read only)",
+  "note": "WHAT: TEMP probe - group mailbox read (read only)\nCOVERS: Delta Novi\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "kbAgentDeltaFH00",
+  "old": "jc · Delta by Marriott · KB Agent",
+  "new": "Delta by Marriott · KB Agent",
+  "note": "WHAT: KB Agent\nCOVERS: Delta by Marriott\nRUNS: manual\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "kbAgentDeltaFH00",
+  "old": "jc · Delta by Marriott · KB Agent",
+  "new": "Delta by Marriott · KB Agent",
+  "note": "WHAT: KB Agent\nCOVERS: Delta by Marriott\nRUNS: manual\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "kbMcpDeltaByMarr",
+  "old": "jc · Delta by Marriott · KB MCP",
+  "new": "Delta by Marriott · KB MCP",
+  "note": "WHAT: KB MCP\nCOVERS: Delta by Marriott\nRUNS: MCP tool\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "kbMcpDeltaByMarr",
+  "old": "jc · Delta by Marriott · KB MCP",
+  "new": "Delta by Marriott · KB MCP",
+  "note": "WHAT: KB MCP\nCOVERS: Delta by Marriott\nRUNS: MCP tool\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "kbAgentDownersGr",
+  "old": "jc · Downers Grove · KB Agent",
+  "new": "Downers Grove · KB Agent",
+  "note": "WHAT: KB Agent\nCOVERS: Downers Grove\nRUNS: manual\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "kbAgentDownersGr",
+  "old": "jc · Downers Grove · KB Agent",
+  "new": "Downers Grove · KB Agent",
+  "note": "WHAT: KB Agent\nCOVERS: Downers Grove\nRUNS: manual\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "kbMcpDownersGrov",
+  "old": "jc · Downers Grove · KB MCP",
+  "new": "Downers Grove · KB MCP",
+  "note": "WHAT: KB MCP\nCOVERS: Downers Grove\nRUNS: MCP tool\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "kbMcpDownersGrov",
+  "old": "jc · Downers Grove · KB MCP",
+  "new": "Downers Grove · KB MCP",
+  "note": "WHAT: KB MCP\nCOVERS: Downers Grove\nRUNS: MCP tool\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "kbAgentEinstein0",
+  "old": "jc · Einsteins · KB Agent",
+  "new": "Einsteins · KB Agent",
+  "note": "WHAT: KB Agent\nCOVERS: Einsteins\nRUNS: manual\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "kbAgentEinstein0",
+  "old": "jc · Einsteins · KB Agent",
+  "new": "Einsteins · KB Agent",
+  "note": "WHAT: KB Agent\nCOVERS: Einsteins\nRUNS: manual\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "kbMcpEinsteins00",
+  "old": "jc · Einsteins · KB MCP",
+  "new": "Einsteins · KB MCP",
+  "note": "WHAT: KB MCP\nCOVERS: Einsteins\nRUNS: MCP tool\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "kbMcpEinsteins00",
+  "old": "jc · Einsteins · KB MCP",
+  "new": "Einsteins · KB MCP",
+  "note": "WHAT: KB MCP\nCOVERS: Einsteins\nRUNS: MCP tool\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "kbAgentEssentDev",
+  "old": "jc · Essential Development · KB Agent",
+  "new": "Essential Development · KB Agent",
+  "note": "WHAT: KB Agent\nCOVERS: Essential Development\nRUNS: manual\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "kbAgentEssentDev",
+  "old": "jc · Essential Development · KB Agent",
+  "new": "Essential Development · KB Agent",
+  "note": "WHAT: KB Agent\nCOVERS: Essential Development\nRUNS: manual\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "kbMcpEssentialDe",
+  "old": "jc · Essential Development · KB MCP",
+  "new": "Essential Development · KB MCP",
+  "note": "WHAT: KB MCP\nCOVERS: Essential Development\nRUNS: MCP tool\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "kbMcpEssentialDe",
+  "old": "jc · Essential Development · KB MCP",
+  "new": "Essential Development · KB MCP",
+  "note": "WHAT: KB MCP\nCOVERS: Essential Development\nRUNS: MCP tool\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "gTgrWVW0brUx4FU2",
+  "old": "jc · Essential Development · TSheets - MCP",
+  "new": "Essential Development · TSheets - MCP",
+  "note": "WHAT: TSheets - MCP\nCOVERS: Essential Development\nRUNS: MCP tool\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "gTgrWVW0brUx4FU2",
+  "old": "jc · Essential Development · TSheets - MCP",
+  "new": "Essential Development · TSheets - MCP",
+  "note": "WHAT: TSheets - MCP\nCOVERS: Essential Development\nRUNS: MCP tool\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "pNFnxmxZ9V1HtjL5",
+  "old": "Paris · Hilton DB MCP (direct tools, A/B vs agent)",
+  "new": "Paris · Hilton DB MCP (direct tools, A/B vs agent)",
+  "note": "WHAT: Hilton DB MCP (direct tools, A/B vs agent)\nCOVERS: Hilton DB MCP (direct tools, A/B vs agent)\nRUNS: MCP tool\nOUTPUT: KB Postgres (kb_ap_aging,kb_bevspot_inventory,kb_bevspot_purchases,kb_bevspot_recipes,kb_bevspot_transfers,kb_booking_pace…)",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "hiltonAgentOrch1",
+  "old": "Paris · Hilton Orchestrator (Claude Haiku 5.5)",
+  "new": "Paris · Hilton Orchestrator (Claude Haiku 5.5)",
+  "note": "WHAT: Hilton Orchestrator (Claude Haiku 5.5)\nCOVERS: Hilton Orchestrator (Claude Haiku 5.5)\nRUNS: webhook\nOUTPUT: KB Postgres (kb_ap_aging,kb_bevspot_inventory,kb_bevspot_purchases,kb_bevspot_recipes,kb_bevspot_transfers,kb_booking_pace…), OneDrive, SharePoint",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "hiltonAgentOrch1",
+  "old": "Paris · Hilton Orchestrator (Claude Haiku 5.5)",
+  "new": "Paris · Hilton Orchestrator (Claude Haiku 5.5)",
+  "note": "WHAT: Hilton Orchestrator (Claude Haiku 5.5)\nCOVERS: Hilton Orchestrator (Claude Haiku 5.5)\nRUNS: webhook\nOUTPUT: KB Postgres (kb_ap_aging,kb_bevspot_inventory,kb_bevspot_purchases,kb_bevspot_recipes,kb_bevspot_transfers,kb_booking_pace…), OneDrive, SharePoint",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "IJ5YVsIBMi5X92bA",
+  "old": "Paris · Hilton Orchestrator (Claude Haiku 5.5) (v2)",
+  "new": "Paris · Hilton Orchestrator (Claude Haiku 5.5) (v2)",
+  "note": "WHAT: Hilton Orchestrator (Claude Haiku 5.5) (v2)\nCOVERS: Hilton Orchestrator (Claude Haiku 5.5) (v2)\nRUNS: webhook\nOUTPUT: KB Postgres (kb_ap_aging,kb_bevspot_inventory,kb_bevspot_purchases,kb_bevspot_recipes,kb_bevspot_transfers,kb_booking_pace…), OneDrive, SharePoint",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "IJ5YVsIBMi5X92bA",
+  "old": "Paris · Hilton Orchestrator (Claude Haiku 5.5) (v2)",
+  "new": "Paris · Hilton Orchestrator (Claude Haiku 5.5) (v2)",
+  "note": "WHAT: Hilton Orchestrator (Claude Haiku 5.5) (v2)\nCOVERS: Hilton Orchestrator (Claude Haiku 5.5) (v2)\nRUNS: webhook\nOUTPUT: KB Postgres (kb_ap_aging,kb_bevspot_inventory,kb_bevspot_purchases,kb_bevspot_recipes,kb_bevspot_transfers,kb_booking_pace…), OneDrive, SharePoint",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "qSDQdMkkU1IWregr",
+  "old": "Hilton PBI — Employee tips — 2026-10-20 (read only)",
+  "new": "Hilton PBI — Employee tips — 2026-10-20 (read only)",
+  "note": "WHAT: Hilton PBI — Employee tips — 2026-10-20 (read only)\nCOVERS: Hilton PBI — Employee tips — 2026-10-20 (read only)\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "hiltonTeamsBot01",
+  "old": "Paris · Hilton Teams bot bridge",
+  "new": "Paris · Hilton Teams bot bridge",
+  "note": "WHAT: Hilton Teams bot bridge\nCOVERS: Hilton Teams bot bridge\nRUNS: webhook\nOUTPUT: KB Postgres (kb_ingest,kb_progress_done…), OneDrive",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "hiltonTeamsBot01",
+  "old": "Paris · Hilton Teams bot bridge",
+  "new": "Paris · Hilton Teams bot bridge",
+  "note": "WHAT: Hilton Teams bot bridge\nCOVERS: Hilton Teams bot bridge\nRUNS: webhook\nOUTPUT: KB Postgres (kb_ingest,kb_progress_done…), OneDrive",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "kbAgentItalianAH",
+  "old": "jc · Italian Restaurant - Auburn Hills · KB Agent",
+  "new": "Italian Restaurant - Auburn Hills · KB Agent",
+  "note": "WHAT: KB Agent\nCOVERS: Italian Restaurant - Auburn Hills\nRUNS: manual\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "kbAgentItalianAH",
+  "old": "jc · Italian Restaurant - Auburn Hills · KB Agent",
+  "new": "Italian Restaurant - Auburn Hills · KB Agent",
+  "note": "WHAT: KB Agent\nCOVERS: Italian Restaurant - Auburn Hills\nRUNS: manual\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "kbMcpItalianRest",
+  "old": "jc · Italian Restaurant - Auburn Hills · KB MCP",
+  "new": "Italian Restaurant - Auburn Hills · KB MCP",
+  "note": "WHAT: KB MCP\nCOVERS: Italian Restaurant - Auburn Hills\nRUNS: MCP tool\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "kbMcpItalianRest",
+  "old": "jc · Italian Restaurant - Auburn Hills · KB MCP",
+  "new": "Italian Restaurant - Auburn Hills · KB MCP",
+  "note": "WHAT: KB MCP\nCOVERS: Italian Restaurant - Auburn Hills\nRUNS: MCP tool\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "kbIndexDocument0",
+  "old": "KB – Index Document",
+  "new": "KB – Index Document",
+  "note": "WHAT: KB – Index Document\nCOVERS: KB – Index Document\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_ingest,kb_mark_error,kb_store_chunks…), OneDrive",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "kbIndexDocument0",
+  "old": "KB – Index Document",
+  "new": "KB – Index Document",
+  "note": "WHAT: KB – Index Document\nCOVERS: KB – Index Document\nRUNS: no trigger\nOUTPUT: KB Postgres (kb_ingest,kb_mark_error,kb_store_chunks…), OneDrive",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "m3apiTestPS01",
+  "old": "_TMP · M3Labor · HTTP API test (Payroll Summary)",
+  "new": "_TMP · M3Labor · HTTP API test (Payroll Summary)",
+  "note": "WHAT: M3Labor · HTTP API test (Payroll Summary)\nCOVERS: M3Labor\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "kbAgentMarcosPiz",
+  "old": "jc · Marco's Pizza · KB Agent",
+  "new": "Marco's Pizza · KB Agent",
+  "note": "WHAT: KB Agent\nCOVERS: Marco's Pizza\nRUNS: manual\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "kbAgentMarcosPiz",
+  "old": "jc · Marco's Pizza · KB Agent",
+  "new": "Marco's Pizza · KB Agent",
+  "note": "WHAT: KB Agent\nCOVERS: Marco's Pizza\nRUNS: manual\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "kbMcpMarcoSPizza",
+  "old": "jc · Marco's Pizza · KB MCP",
+  "new": "Marco's Pizza · KB MCP",
+  "note": "WHAT: KB MCP\nCOVERS: Marco's Pizza\nRUNS: MCP tool\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "kbMcpMarcoSPizza",
+  "old": "jc · Marco's Pizza · KB MCP",
+  "new": "Marco's Pizza · KB MCP",
+  "note": "WHAT: KB MCP\nCOVERS: Marco's Pizza\nRUNS: MCP tool\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "kbAgentMonroeOBG",
+  "old": "jc · Monroe OBGYN · KB Agent",
+  "new": "Monroe OBGYN · KB Agent",
+  "note": "WHAT: KB Agent\nCOVERS: Monroe OBGYN\nRUNS: manual\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "kbAgentMonroeOBG",
+  "old": "jc · Monroe OBGYN · KB Agent",
+  "new": "Monroe OBGYN · KB Agent",
+  "note": "WHAT: KB Agent\nCOVERS: Monroe OBGYN\nRUNS: manual\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "kbMcpMonroeObgyn",
+  "old": "jc · Monroe OBGYN · KB MCP",
+  "new": "Monroe OBGYN · KB MCP",
+  "note": "WHAT: KB MCP\nCOVERS: Monroe OBGYN\nRUNS: MCP tool\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "kbMcpMonroeObgyn",
+  "old": "jc · Monroe OBGYN · KB MCP",
+  "new": "Monroe OBGYN · KB MCP",
+  "note": "WHAT: KB MCP\nCOVERS: Monroe OBGYN\nRUNS: MCP tool\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "kbAgentStarbucks",
+  "old": "jc · Starbucks · KB Agent",
+  "new": "Starbucks · KB Agent",
+  "note": "WHAT: KB Agent\nCOVERS: Starbucks\nRUNS: manual\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "kbAgentStarbucks",
+  "old": "jc · Starbucks · KB Agent",
+  "new": "Starbucks · KB Agent",
+  "note": "WHAT: KB Agent\nCOVERS: Starbucks\nRUNS: manual\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "kbMcpStarbucks00",
+  "old": "jc · Starbucks · KB MCP",
+  "new": "Starbucks · KB MCP",
+  "note": "WHAT: KB MCP\nCOVERS: Starbucks\nRUNS: MCP tool\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "kbMcpStarbucks00",
+  "old": "jc · Starbucks · KB MCP",
+  "new": "Starbucks · KB MCP",
+  "note": "WHAT: KB MCP\nCOVERS: Starbucks\nRUNS: MCP tool\nOUTPUT: KB Postgres (kb_folder_map,kb_get_document,kb_list_documents,kb_reader,kb_search…)",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "fz8rD0e7cOLekFCL",
+  "old": "TEST content download (app-only)",
+  "new": "TEST content download (app-only)",
+  "note": "WHAT: TEST content download (app-only)\nCOVERS: TEST content download (app-only)\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "toastLiveValidation20261016",
+  "old": "Toast Live – Internal validation (manual only)",
+  "new": "Toast Live – Internal validation (manual only)",
+  "note": "WHAT: Toast Live – Internal validation (manual only)\nCOVERS: Toast Live – Internal validation (manual only)\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "toastLiveValidation20261016",
+  "old": "Toast Live – Internal validation (manual only)",
+  "new": "Toast Live – Internal validation (manual only)",
+  "note": "WHAT: Toast Live – Internal validation (manual only)\nCOVERS: Toast Live – Internal validation (manual only)\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "amVj0Qw7ULSMaC21",
+  "old": "Bell Bistro + Einstein Bagel · Toast Live – Sales, Menus, Labor",
+  "new": "Bell Bistro + Einstein Bagel · Toast Live – Sales, Menus, Labor",
+  "note": "WHAT: Toast Live – Sales, Menus, Labor\nCOVERS: Toast Live – Sales, Menus, Labor\nRUNS: webhook, manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "amVj0Qw7ULSMaC21",
+  "old": "Bell Bistro + Einstein Bagel · Toast Live – Sales, Menus, Labor",
+  "new": "Bell Bistro + Einstein Bagel · Toast Live – Sales, Menus, Labor",
+  "note": "WHAT: Toast Live – Sales, Menus, Labor\nCOVERS: Toast Live – Sales, Menus, Labor\nRUNS: webhook, manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "r3fhjSiei7wHgKSZ",
+  "old": "Toast – True Market + Adelina – API access check",
+  "new": "Toast – True Market + Adelina – API access check",
+  "note": "WHAT: Toast – True Market + Adelina – API access check\nCOVERS: Toast – True Market + Adelina – API access check\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "r3fhjSiei7wHgKSZ",
+  "old": "Toast – True Market + Adelina – API access check",
+  "new": "Toast – True Market + Adelina – API access check",
+  "note": "WHAT: Toast – True Market + Adelina – API access check\nCOVERS: Toast – True Market + Adelina – API access check\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "toastAuthFixture20261020",
+  "old": "Toast — Authentication fixture (no Toast network access)",
+  "new": "Toast — Authentication fixture (no Toast network access)",
+  "note": "WHAT: Toast — Authentication fixture (no Toast network access)\nCOVERS: Toast — Authentication fixture (no Toast network access)\nRUNS: no trigger\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "toastAuthFixtureValidation20261020",
+  "old": "Toast — Cold refresh fixture validation (synthetic tokens only)",
+  "new": "Toast — Cold refresh fixture validation (synthetic tokens only)",
+  "note": "WHAT: Toast — Cold refresh fixture validation (synthetic tokens only)\nCOVERS: Toast — Cold refresh fixture validation (synthetic tokens only)\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "toastCacheValidation20261020",
+  "old": "Toast — Token reuse validation (no business data pulls)",
+  "new": "Toast — Token reuse validation (no business data pulls)",
+  "note": "WHAT: Toast — Token reuse validation (no business data pulls)\nCOVERS: Toast — Token reuse validation (no business data pulls)\nRUNS: manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5678",
+  "id": "o5i09xcxk3zr32k4",
+  "old": "Hilton · Toast+M3 · F&B hourly pay + tips email · Daily 9a (webhook from fnb-daily.timer)",
+  "new": "Hilton · Toast+M3 · F&B hourly pay + tips email · Daily 9a (webhook from fnb-daily.timer)",
+  "note": "WHAT: Toast+M3 · F&B hourly pay + tips email · Daily 9a (webhook from fnb-daily.timer)\nCOVERS: Toast+M3\nRUNS: webhook\nOUTPUT: OneDrive, SharePoint, Email → MP@cicerohg.com, SP@cicerohg.com, er@gemhosp.com, rajul.pillai@hilton.com",
+  "active": true
+ },
+ {
+  "inst": "5678",
+  "id": "toastLiveLocations20261016",
+  "old": "jc · True Market + Adelina · Toast Live – Sales, Menus, Labor",
+  "new": "True Market + Adelina · Toast Live – Sales, Menus, Labor",
+  "note": "WHAT: Toast Live – Sales, Menus, Labor\nCOVERS: True Market + Adelina\nRUNS: webhook, manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ },
+ {
+  "inst": "5679",
+  "id": "toastLiveLocations20261016",
+  "old": "jc · True Market + Adelina · Toast Live – Sales, Menus, Labor",
+  "new": "True Market + Adelina · Toast Live – Sales, Menus, Labor",
+  "note": "WHAT: Toast Live – Sales, Menus, Labor\nCOVERS: True Market + Adelina\nRUNS: webhook, manual\nOUTPUT: in-workflow / tool response only",
+  "active": false
+ }
+]
